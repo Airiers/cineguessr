@@ -51,7 +51,7 @@ function getRandomImage() {
 
   localStorage.setItem("usedImages", JSON.stringify(cache));
 
-  return `/img/${randomId}.jpg`;
+  return `/cineguessr/img/${randomId}.jpg`;
 }
 
 // Gestion du zoom

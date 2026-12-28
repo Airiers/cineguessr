@@ -7,7 +7,7 @@ body {
   gap: 20px;
   background-image:
     linear-gradient(rgb(15 23 42 / 0.65), rgb(15 23 42 / 0.65)),
-    url("background.jpg");
+    url("/cineguessr/background.jpg");
   background-position: center;
   background-size: cover;
 }
