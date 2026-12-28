@@ -4,7 +4,7 @@ body {
   align-items: center;
   justify-content: center;
   height: auto;
-  gap: 20px;
+  gap: 10px;
   background-image:
     linear-gradient(rgb(15 23 42 / 0.65), rgb(15 23 42 / 0.65)),
     url("/cineguessr/background.jpg");
